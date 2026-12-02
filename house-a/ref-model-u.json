@@ -41,6 +41,30 @@
      "off": 0.024,
      "ops": [
       {
+       "id": "o63",
+       "type": "window",
+       "at": 2.025,
+       "w": 0.74,
+       "sill": 1.2,
+       "head": 2.4,
+       "style": "casement",
+       "panes": 1,
+       "product": "casement sash (side-hung, opening)",
+       "frosted": true
+      },
+      {
+       "id": "o64",
+       "type": "window",
+       "at": 2.765,
+       "w": 1.56,
+       "sill": 1.2,
+       "head": 2.4,
+       "style": "fix",
+       "panes": 1,
+       "product": "large FIX pane",
+       "frosted": true
+      },
+      {
        "id": "o1",
        "type": "window",
        "at": 4.675,
@@ -271,6 +295,18 @@
        "sill": -0.2,
        "head": 2.13,
        "side": 1
+      },
+      {
+       "id": "o65",
+       "type": "window",
+       "at": 4.175,
+       "w": 0.65,
+       "sill": 1.2,
+       "head": 2.4,
+       "style": "casement",
+       "panes": 1,
+       "product": "casement sash (side-hung, opening)",
+       "frosted": true
       }
      ]
     },
