@@ -41,22 +41,21 @@
      "off": 0.024,
      "ops": [
       {
-       "id": "o63",
-       "type": "window",
-       "at": 2.025,
-       "w": 0.74,
-       "sill": 1.2,
-       "head": 2.4,
-       "style": "casement",
-       "panes": 1,
-       "product": "casement sash (side-hung, opening)",
-       "frosted": true
+       "id": "o66",
+       "type": "door",
+       "at": 1.93,
+       "w": 0.8,
+       "sill": 0.0,
+       "head": 2.0,
+       "frost": 1,
+       "side": -1,
+       "product": "glazed exterior door, frosted, opening inward (to the outdoor deck)"
       },
       {
        "id": "o64",
        "type": "window",
-       "at": 2.765,
-       "w": 1.56,
+       "at": 2.83,
+       "w": 1.495,
        "sill": 1.2,
        "head": 2.4,
        "style": "fix",
@@ -1512,6 +1511,50 @@
      "h": 1.75
     },
     {
+     "id": "x57",
+     "kind": "fence",
+     "x": -8.69,
+     "y": -5.805,
+     "w": 2.7,
+     "d": 0.07,
+     "a": 0.0,
+     "h": 2.3,
+     "fin": "ground"
+    },
+    {
+     "id": "x58",
+     "kind": "fence",
+     "x": -8.69,
+     "y": -1.485,
+     "w": 2.7,
+     "d": 0.07,
+     "a": 0.0,
+     "h": 2.3,
+     "fin": "ground"
+    },
+    {
+     "id": "x59",
+     "kind": "fence",
+     "x": -10.005,
+     "y": -4.135,
+     "w": 0.07,
+     "d": 3.27,
+     "a": 0.0,
+     "h": 2.3,
+     "fin": "ground"
+    },
+    {
+     "id": "x60",
+     "kind": "fence",
+     "x": -10.005,
+     "y": -2.02,
+     "w": 0.07,
+     "d": 0.9,
+     "a": 0.0,
+     "h": 2.3,
+     "fin": "groundGate"
+    },
+    {
      "id": "x2",
      "kind": "rail",
      "x": -0.55,
@@ -2965,7 +3008,7 @@
      "a": -1.570796
     },
     {
-     "id": "x57",
+     "id": "x61",
      "kind": "chair",
      "x": 1.85,
      "y": 2.94,
@@ -2974,7 +3017,7 @@
      "a": 3.141593
     },
     {
-     "id": "x58",
+     "id": "x62",
      "kind": "chair",
      "x": 1.85,
      "y": 4.3,
@@ -3462,6 +3505,21 @@
    2.61,
    0.636,
    -0.35
+  ],
+  "decks": [
+   [
+    -10.04,
+    -5.84,
+    -7.34,
+    -1.45,
+    -0.15
+   ]
+  ],
+  "deckLabels": [
+   [
+    "Outdoor deck (fenced)",
+    "屋外スペース（目隠しフェンス）"
+   ]
   ]
  },
  "finish": {
